@@ -1,0 +1,15 @@
+# app service
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: app-service
+  namespace: demo
+spec:
+  type: NodePort
+  selector:
+    app: app-deployment
+  ports:
+    - port: 3000 # port exposed inside the cluster
+      targetPort: 3000 # port the container is actually listening on
+      nodePort: 30080 # port exposed on the node (externally accessible)

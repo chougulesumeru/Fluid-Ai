@@ -1,0 +1,6 @@
+# namespace configuration file
+
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: demo

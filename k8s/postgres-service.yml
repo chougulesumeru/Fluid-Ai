@@ -1,0 +1,14 @@
+# postgres-service
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: postgres-service
+  namespace: demo
+spec:
+  selector:
+    app: postgres-deployment
+  ports:
+    - port: 5432
+      targetPort: 5432
+
