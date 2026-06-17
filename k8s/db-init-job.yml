@@ -19,8 +19,8 @@ spec:
                   name: postgres-secret
                   key: POSTGRES_PASSWORD
           command:
-            - sh
-            - -c
+            - sh # using shell command
+            - -c # run the following string as a command
             - |
               psql -h postgres -U postgres -d appdb -c "
                 CREATE TABLE IF NOT EXISTS users (
